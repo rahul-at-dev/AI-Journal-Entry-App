@@ -59,9 +59,9 @@ function getAppHTML(): string {
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
-  <meta name="description" content="MindScribe - AI-Powered Personal Journal & Mood Analytics">
-  <meta name="theme-color" content="#6366f1">
-  <title>MindScribe - AI Journal & Mood Analytics</title>
+  <meta name="description" content="AI Journal - AI-Powered Personal Journal & Mood Analytics">
+  <meta name="theme-color" content="#ba7979">
+  <title>AI Journal - AI Journal & Mood Analytics</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
@@ -77,10 +77,10 @@ function getAppHTML(): string {
       --text-secondary: #64748b;
       --text-muted: #94a3b8;
       --border: #e2e8f0;
-      --border-focus: #6366f1;
-      --accent: #6366f1;
-      --accent-hover: #4f46e5;
-      --accent-light: #eef2ff;
+      --border-focus: #ba7979;
+      --accent: #ba7979;
+      --accent-hover: #a85f5f;
+      --accent-light: #fdf0f0;
       --success: #10b981;
       --success-light: #d1fae5;
       --warning: #f59e0b;
@@ -110,10 +110,10 @@ function getAppHTML(): string {
       --text-secondary: #94a3b8;
       --text-muted: #64748b;
       --border: #334155;
-      --border-focus: #818cf8;
-      --accent: #818cf8;
-      --accent-hover: #6366f1;
-      --accent-light: #1e1b4b;
+      --border-focus: #d4a0a0;
+      --accent: #d4a0a0;
+      --accent-hover: #ba7979;
+      --accent-light: #2d1f1f;
       --success: #34d399;
       --success-light: #064e3b;
       --warning: #fbbf24;
@@ -150,8 +150,8 @@ function getAppHTML(): string {
     .auth-container { min-height: 100vh; display: flex; align-items: center; justify-content: center; background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f64f59 100%); padding: 24px; }
     .auth-card { background: var(--bg-card); border-radius: var(--radius-xl); padding: 40px; width: 100%; max-width: 440px; box-shadow: var(--shadow-lg); }
     .auth-logo { display: flex; align-items: center; gap: 12px; margin-bottom: 32px; }
-    .auth-logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #6366f1, #8b5cf6); border-radius: 14px; display: flex; align-items: center; justify-content: center; color: white; font-size: 22px; }
-    .auth-logo-text { font-size: 22px; font-weight: 800; background: linear-gradient(135deg, #6366f1, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .auth-logo-icon { width: 48px; height: 48px; background: linear-gradient(135deg, #ba7979, #c9547e); border-radius: 14px; display: flex; align-items: center; justify-content: center; color: white; font-size: 22px; }
+    .auth-logo-text { font-size: 22px; font-weight: 800; background: linear-gradient(135deg, #ba7979, #c9547e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .auth-title { font-size: 26px; font-weight: 700; margin-bottom: 8px; }
     .auth-subtitle { color: var(--text-secondary); margin-bottom: 28px; font-size: 14px; }
     
@@ -159,7 +159,7 @@ function getAppHTML(): string {
     .form-group { margin-bottom: 18px; }
     .form-label { display: block; font-size: 13px; font-weight: 600; color: var(--text-secondary); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
     .form-input { width: 100%; padding: 11px 14px; border: 1.5px solid var(--border); border-radius: var(--radius-sm); background: var(--bg-input); color: var(--text-primary); font-size: 14px; transition: var(--transition); }
-    .form-input:focus { border-color: var(--border-focus); box-shadow: 0 0 0 3px rgba(99,102,241,0.12); background: var(--bg-card); }
+    .form-input:focus { border-color: var(--border-focus); box-shadow: 0 0 0 3px rgba(186,121,121,0.12); background: var(--bg-card); }
     .form-input::placeholder { color: var(--text-muted); }
     .form-input-icon { position: relative; }
     .form-input-icon .form-input { padding-left: 42px; }
@@ -172,8 +172,8 @@ function getAppHTML(): string {
     .btn-lg { padding: 13px 24px; font-size: 15px; border-radius: var(--radius); }
     .btn-icon { width: 36px; height: 36px; padding: 0; border-radius: 8px; }
     .btn-icon.btn-sm { width: 30px; height: 30px; }
-    .btn-primary { background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; box-shadow: 0 2px 8px rgba(99,102,241,0.3); }
-    .btn-primary:hover { background: linear-gradient(135deg, #4f46e5, #7c3aed); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(99,102,241,0.4); }
+    .btn-primary { background: linear-gradient(135deg, #ba7979, #c9547e); color: white; box-shadow: 0 2px 8px rgba(186,121,121,0.3); }
+    .btn-primary:hover { background: linear-gradient(135deg, #a85f5f, #b03e6e); transform: translateY(-1px); box-shadow: 0 4px 12px rgba(186,121,121,0.4); }
     .btn-primary:active { transform: translateY(0); }
     .btn-secondary { background: var(--bg-input); color: var(--text-primary); border: 1.5px solid var(--border); }
     .btn-secondary:hover { background: var(--border); }
@@ -207,8 +207,8 @@ function getAppHTML(): string {
     /* ============ SIDEBAR NAV ============ */
     .sidebar-brand { padding: 20px; border-bottom: 1px solid var(--border); }
     .brand-logo { display: flex; align-items: center; gap: 10px; }
-    .brand-icon { width: 38px; height: 38px; background: linear-gradient(135deg, #6366f1, #8b5cf6); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; }
-    .brand-name { font-size: 18px; font-weight: 800; background: linear-gradient(135deg, #6366f1, #8b5cf6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .brand-icon { width: 38px; height: 38px; background: linear-gradient(135deg, #ba7979, #c9547e); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 16px; }
+    .brand-name { font-size: 18px; font-weight: 800; background: linear-gradient(135deg, #ba7979, #c9547e); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
     .sidebar-nav { padding: 12px 10px; flex: 1; }
     .nav-section { margin-bottom: 6px; }
     .nav-section-title { font-size: 10px; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; padding: 8px 10px 4px; }
@@ -220,7 +220,7 @@ function getAppHTML(): string {
     .sidebar-footer { padding: 12px 10px; border-top: 1px solid var(--border); }
     .user-profile { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: var(--radius-sm); cursor: pointer; transition: var(--transition); }
     .user-profile:hover { background: var(--bg-input); }
-    .user-avatar { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 14px; flex-shrink: 0; overflow: hidden; }
+    .user-avatar { width: 36px; height: 36px; border-radius: 50%; background: linear-gradient(135deg, #ba7979, #c9547e); display: flex; align-items: center; justify-content: center; color: white; font-weight: 700; font-size: 14px; flex-shrink: 0; overflow: hidden; }
     .user-avatar img { width: 100%; height: 100%; object-fit: cover; }
     .user-info { flex: 1; min-width: 0; }
     .user-name { font-size: 13px; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -234,7 +234,7 @@ function getAppHTML(): string {
     .menu-toggle:hover { background: var(--bg-input); }
     .header-search { flex: 1; max-width: 360px; position: relative; }
     .header-search input { width: 100%; padding: 8px 14px 8px 38px; border: 1.5px solid var(--border); border-radius: 999px; background: var(--bg-input); color: var(--text-primary); font-size: 13.5px; transition: var(--transition); }
-    .header-search input:focus { border-color: var(--border-focus); background: var(--bg-card); box-shadow: 0 0 0 3px rgba(99,102,241,0.1); }
+    .header-search input:focus { border-color: var(--border-focus); background: var(--bg-card); box-shadow: 0 0 0 3px rgba(186,121,121,0.1); }
     .header-search i { position: absolute; left: 12px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 13px; }
     .theme-toggle { width: 38px; height: 38px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--text-secondary); transition: var(--transition); font-size: 16px; }
     .theme-toggle:hover { background: var(--bg-input); color: var(--text-primary); }
@@ -277,7 +277,7 @@ function getAppHTML(): string {
     .mood-calm { background: #e0f2fe; color: #0369a1; }
     .mood-productive { background: #dcfce7; color: #15803d; }
     .mood-neutral { background: #f1f5f9; color: #475569; }
-    .mood-tired { background: #f3e8ff; color: #7c3aed; }
+    .mood-tired { background: #fdf0f0; color: #ba7979; }
     .mood-sad { background: #dbeafe; color: #1d4ed8; }
     .mood-angry { background: #fee2e2; color: #b91c1c; }
     .mood-stressed { background: #ffedd5; color: #c2410c; }
@@ -313,7 +313,7 @@ function getAppHTML(): string {
     .toolbar-btn.active { background: var(--accent-light); color: var(--accent); }
     .toolbar-separator { width: 1px; background: var(--border); margin: 2px 4px; }
     .editor-content { min-height: 300px; padding: 16px; border: 1.5px solid var(--border); border-radius: 0 0 var(--radius-sm) var(--radius-sm); background: var(--bg-card); color: var(--text-primary); font-size: 15px; line-height: 1.7; outline: none; }
-    .editor-content:focus { border-color: var(--border-focus); box-shadow: 0 0 0 3px rgba(99,102,241,0.12); }
+    .editor-content:focus { border-color: var(--border-focus); box-shadow: 0 0 0 3px rgba(186,121,121,0.12); }
     .editor-content h1 { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
     .editor-content h2 { font-size: 20px; font-weight: 600; margin-bottom: 6px; }
     .editor-content h3 { font-size: 17px; font-weight: 600; margin-bottom: 6px; }
@@ -366,7 +366,7 @@ function getAppHTML(): string {
     .goal-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 10px; }
     .goal-title { font-weight: 600; font-size: 15px; }
     .goal-progress-bar { height: 8px; background: var(--bg-input); border-radius: 999px; overflow: hidden; margin: 10px 0; }
-    .goal-progress-fill { height: 100%; border-radius: 999px; transition: width 0.5s ease; background: linear-gradient(90deg, #6366f1, #8b5cf6); }
+    .goal-progress-fill { height: 100%; border-radius: 999px; transition: width 0.5s ease; background: linear-gradient(90deg, #ba7979, #c9547e); }
     .goal-meta { display: flex; align-items: center; justify-content: space-between; font-size: 12px; color: var(--text-muted); }
     
     /* ============ HABIT TRACKER ============ */
@@ -387,8 +387,8 @@ function getAppHTML(): string {
     .search-result-item:hover { border-color: var(--accent); background: var(--accent-light); }
     
     /* ============ AI INSIGHTS ============ */
-    .ai-card { background: linear-gradient(135deg, rgba(99,102,241,0.08), rgba(139,92,246,0.08)); border: 1px solid rgba(99,102,241,0.2); border-radius: var(--radius-lg); padding: 20px; }
-    .ai-icon { width: 40px; height: 40px; background: linear-gradient(135deg, #6366f1, #8b5cf6); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; margin-bottom: 12px; }
+    .ai-card { background: linear-gradient(135deg, rgba(186,121,121,0.08), rgba(201,84,126,0.08)); border: 1px solid rgba(186,121,121,0.2); border-radius: var(--radius-lg); padding: 20px; }
+    .ai-icon { width: 40px; height: 40px; background: linear-gradient(135deg, #ba7979, #c9547e); border-radius: 10px; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; margin-bottom: 12px; }
     .ai-typing { display: inline-flex; gap: 4px; }
     .ai-typing span { width: 6px; height: 6px; background: var(--accent); border-radius: 50%; animation: bounce 1.2s infinite; }
     .ai-typing span:nth-child(2) { animation-delay: 0.2s; }
@@ -398,7 +398,7 @@ function getAppHTML(): string {
     /* ============ VOICE RECORDER ============ */
     .voice-recorder { border: 2px dashed var(--border); border-radius: var(--radius-lg); padding: 24px; text-align: center; transition: var(--transition); }
     .voice-recorder.recording { border-color: var(--danger); background: var(--danger-light); }
-    .record-btn { width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); color: white; font-size: 24px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; box-shadow: 0 4px 16px rgba(99,102,241,0.4); transition: var(--transition); }
+    .record-btn { width: 70px; height: 70px; border-radius: 50%; background: linear-gradient(135deg, #ba7979, #c9547e); color: white; font-size: 24px; display: flex; align-items: center; justify-content: center; margin: 0 auto 12px; box-shadow: 0 4px 16px rgba(186,121,121,0.4); transition: var(--transition); }
     .record-btn:hover { transform: scale(1.05); }
     .record-btn.recording { background: linear-gradient(135deg, #ef4444, #dc2626); box-shadow: 0 4px 16px rgba(239,68,68,0.4); animation: pulse-record 1.5s infinite; }
     @keyframes pulse-record { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
@@ -412,7 +412,7 @@ function getAppHTML(): string {
     
     /* ============ PROFILE ============ */
     .profile-header { display: flex; align-items: center; gap: 20px; margin-bottom: 28px; }
-    .profile-avatar-large { width: 88px; height: 88px; border-radius: 50%; background: linear-gradient(135deg, #6366f1, #8b5cf6); display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; font-weight: 700; border: 4px solid var(--bg-card); box-shadow: var(--shadow-md); overflow: hidden; flex-shrink: 0; }
+    .profile-avatar-large { width: 88px; height: 88px; border-radius: 50%; background: linear-gradient(135deg, #ba7979, #c9547e); display: flex; align-items: center; justify-content: center; color: white; font-size: 32px; font-weight: 700; border: 4px solid var(--bg-card); box-shadow: var(--shadow-md); overflow: hidden; flex-shrink: 0; }
     
     /* ============ TABS ============ */
     .tabs { display: flex; gap: 4px; border-bottom: 2px solid var(--border); margin-bottom: 20px; overflow-x: auto; }
@@ -528,7 +528,7 @@ function getAppHTML(): string {
     
     /* Insight panels */
     .insight-panel { border-radius: var(--radius); padding: 16px; margin-bottom: 12px; }
-    .insight-panel.purple { background: linear-gradient(135deg, rgba(139,92,246,0.1), rgba(99,102,241,0.1)); border: 1px solid rgba(99,102,241,0.2); }
+    .insight-panel.purple { background: linear-gradient(135deg, rgba(201,84,126,0.1), rgba(186,121,121,0.1)); border: 1px solid rgba(186,121,121,0.2); }
     .insight-panel.blue { background: rgba(59,130,246,0.08); border: 1px solid rgba(59,130,246,0.2); }
     .insight-panel.green { background: rgba(16,185,129,0.08); border: 1px solid rgba(16,185,129,0.2); }
     .insight-panel.orange { background: rgba(245,158,11,0.08); border: 1px solid rgba(245,158,11,0.2); }
@@ -656,7 +656,7 @@ function getAppHTML(): string {
         <div class="auth-card fade-in">
           <div class="auth-logo">
             <div class="auth-logo-icon"><i class="fas fa-brain"></i></div>
-            <span class="auth-logo-text">MindScribe</span>
+            <span class="auth-logo-text">AI Journal</span>
           </div>
           \${mode === 'login' ? renderLoginForm() : mode === 'register' ? renderRegisterForm() : renderForgotForm()}
         </div>
@@ -690,10 +690,6 @@ function getAppHTML(): string {
           <i class="fas fa-sign-in-alt"></i> Sign In
         </button>
       </form>
-      <div class="divider">or</div>
-      <button onclick="demoLogin()" class="btn btn-secondary btn-full" style="gap:8px;">
-        <i class="fas fa-play-circle" style="color:var(--accent)"></i> Try Demo Account
-      </button>
       <p style="text-align:center;font-size:13px;margin-top:20px;color:var(--text-secondary);">
         Don't have an account? <a href="#" onclick="renderAuth('register')" style="color:var(--accent);font-weight:600;">Sign up</a>
       </p>
@@ -793,7 +789,7 @@ function getAppHTML(): string {
       State.token = data.token;
       State.user = data.user;
       localStorage.setItem('ms_token', data.token);
-      toast('Welcome to MindScribe! 🎉', 'success');
+      toast('Welcome to AI Journal! 🎉', 'success');
       renderApp();
     } catch(e) {
       toast(e.message, 'error');
@@ -818,7 +814,7 @@ function getAppHTML(): string {
     } catch(e) {
       // Fallback: try login with demo credentials
       try {
-        const data = await post('/auth/login', { email: 'demo@mindscribe.app', password: 'demo1234' });
+        const data = await post('/auth/login', { email: 'demo@aijournal.app', password: 'demo1234' });
         State.token = data.token;
         State.user = data.user;
         localStorage.setItem('ms_token', data.token);
@@ -870,7 +866,7 @@ function getAppHTML(): string {
         <div class="sidebar-brand">
           <div class="brand-logo">
             <div class="brand-icon"><i class="fas fa-brain"></i></div>
-            <span class="brand-name">MindScribe</span>
+            <span class="brand-name">AI Journal</span>
           </div>
         </div>
         <nav class="sidebar-nav">\`;
@@ -1094,7 +1090,7 @@ function getAppHTML(): string {
                   <button class="btn btn-secondary" onclick="navigateTo('new-entry')" style="justify-content:flex-start;gap:10px;"><i class="fas fa-pen" style="color:var(--accent)"></i> Write Today's Entry</button>
                   <button class="btn btn-secondary" onclick="navigateTo('mood')" style="justify-content:flex-start;gap:10px;"><i class="fas fa-heart" style="color:#be185d"></i> Log Mood</button>
                   <button class="btn btn-secondary" onclick="navigateTo('goals')" style="justify-content:flex-start;gap:10px;"><i class="fas fa-bullseye" style="color:var(--success)"></i> Update Goals</button>
-                  <button class="btn btn-secondary" onclick="navigateTo('ai-insights')" style="justify-content:flex-start;gap:10px;"><i class="fas fa-brain" style="color:#8b5cf6"></i> Get AI Insights</button>
+                  <button class="btn btn-secondary" onclick="navigateTo('ai-insights')" style="justify-content:flex-start;gap:10px;"><i class="fas fa-brain" style="color:#ba7979"></i> Get AI Insights</button>
                 </div>
               </div>
             </div>
@@ -1137,7 +1133,7 @@ function getAppHTML(): string {
         labels,
         datasets: [{
           data,
-          backgroundColor: 'rgba(99,102,241,0.7)',
+          backgroundColor: 'rgba(186,121,121,0.7)',
           borderRadius: 6,
           borderSkipped: false
         }]
@@ -1167,7 +1163,7 @@ function getAppHTML(): string {
       type: 'doughnut',
       data: {
         labels: entries.map(([k]) => k.charAt(0).toUpperCase() + k.slice(1)),
-        datasets: [{ data: entries.map(([,v]) => v), backgroundColor: entries.map(([k]) => moodColorMap[k] || '#6366f1'), borderWidth: 2, borderColor: getComputedStyle(document.documentElement).getPropertyValue('--bg-card').trim() }]
+        datasets: [{ data: entries.map(([,v]) => v), backgroundColor: entries.map(([k]) => moodColorMap[k] || '#ba7979'), borderWidth: 2, borderColor: getComputedStyle(document.documentElement).getPropertyValue('--bg-card').trim() }]
       },
       options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 }, color: getComputedStyle(document.documentElement).getPropertyValue('--text-secondary').trim() } } }, cutout: '65%' }
     });
@@ -1473,7 +1469,7 @@ function getAppHTML(): string {
             
             <!-- AI Mood Analysis -->
             <div class="card" style="padding:16px;">
-              <div class="font-semibold text-sm" style="margin-bottom:10px;"><i class="fas fa-brain" style="color:#8b5cf6;margin-right:6px;"></i>AI Mood Analysis</div>
+              <div class="font-semibold text-sm" style="margin-bottom:10px;"><i class="fas fa-brain" style="color:#ba7979;margin-right:6px;"></i>AI Mood Analysis</div>
               <p class="text-sm text-muted" style="margin-bottom:10px;">Let AI analyze your writing for emotional insights</p>
               <button class="btn btn-secondary w-full" onclick="analyzeEntryMood()" id="analyzeBtn">
                 <i class="fas fa-magic"></i> Analyze Entry
@@ -1983,11 +1979,11 @@ function getAppHTML(): string {
         datasets: [{
           label: 'Mood Score',
           data: scores,
-          borderColor: '#6366f1',
-          backgroundColor: 'rgba(99,102,241,0.1)',
+          borderColor: '#ba7979',
+          backgroundColor: 'rgba(186,121,121,0.1)',
           tension: 0.4,
           fill: true,
-          pointBackgroundColor: '#6366f1',
+          pointBackgroundColor: '#ba7979',
           pointRadius: 4,
           spanGaps: true
         }]
@@ -2022,7 +2018,7 @@ function getAppHTML(): string {
       type: 'bar',
       data: {
         labels: entries.map(([k]) => k.charAt(0).toUpperCase()+k.slice(1)),
-        datasets: [{ data: entries.map(([,v]) => v), backgroundColor: entries.map(([k]) => moodColorMap[k]||'#6366f1'), borderRadius: 6, borderSkipped: false }]
+        datasets: [{ data: entries.map(([,v]) => v), backgroundColor: entries.map(([k]) => moodColorMap[k]||'#ba7979'), borderRadius: 6, borderSkipped: false }]
       },
       options: {
         responsive: true, maintainAspectRatio: false,
@@ -2154,7 +2150,7 @@ function getAppHTML(): string {
       }
       State.chartInstances.freq = new Chart(freqCtx, {
         type: 'bar',
-        data: { labels, datasets: [{ data, backgroundColor: 'rgba(99,102,241,0.7)', borderRadius: 4, borderSkipped: false }] },
+        data: { labels, datasets: [{ data, backgroundColor: 'rgba(186,121,121,0.7)', borderRadius: 4, borderSkipped: false }] },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
           scales: { x: { grid: { display: false }, ticks: { color: '#94a3b8' } }, y: { grid: { color: 'rgba(148,163,184,0.1)' }, ticks: { stepSize: 1, color: '#94a3b8' }, beginAtZero: true } } }
       });
@@ -2188,7 +2184,7 @@ function getAppHTML(): string {
       const entries = Object.entries(stats.categoryDistribution);
       State.chartInstances.cat = new Chart(catCtx, {
         type: 'doughnut',
-        data: { labels: entries.map(([k]) => k), datasets: [{ data: entries.map(([,v]) => v), backgroundColor: ['#6366f1','#8b5cf6','#06b6d4','#10b981','#f59e0b','#ef4444'], borderWidth: 2 }] },
+        data: { labels: entries.map(([k]) => k), datasets: [{ data: entries.map(([,v]) => v), backgroundColor: ['#ba7979','#c9547e','#06b6d4','#10b981','#f59e0b','#ef4444'], borderWidth: 2 }] },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { boxWidth: 10, font: { size: 11 }, color: '#94a3b8' } } }, cutout: '60%' }
       });
     }
@@ -2222,7 +2218,7 @@ function getAppHTML(): string {
       const hourLabels = hours.map(h => h === 0 ? '12am' : h < 12 ? h+'am' : h === 12 ? '12pm' : (h-12)+'pm');
       State.chartInstances.hour = new Chart(hourCtx, {
         type: 'bar',
-        data: { labels: hourLabels, datasets: [{ data: hourData, backgroundColor: hourData.map(v => v > 0 ? 'rgba(99,102,241,0.7)' : 'rgba(148,163,184,0.1)'), borderRadius: 4, borderSkipped: false }] },
+        data: { labels: hourLabels, datasets: [{ data: hourData, backgroundColor: hourData.map(v => v > 0 ? 'rgba(186,121,121,0.7)' : 'rgba(148,163,184,0.1)'), borderRadius: 4, borderSkipped: false }] },
         options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { display: false } },
           scales: { x: { grid: { display: false }, ticks: { color: '#94a3b8', maxRotation: 45 } }, y: { grid: { color: 'rgba(148,163,184,0.1)' }, ticks: { stepSize: 1, color: '#94a3b8' }, beginAtZero: true } } }
       });
@@ -2247,9 +2243,9 @@ function getAppHTML(): string {
         </div>
         
         <div class="grid-2" style="margin-bottom:20px;">
-          <div class="card" style="background:linear-gradient(135deg,rgba(99,102,241,0.08),rgba(139,92,246,0.08));border:1px solid rgba(99,102,241,0.2);">
+          <div class="card" style="background:linear-gradient(135deg,rgba(186,121,121,0.08),rgba(201,84,126,0.08));border:1px solid rgba(186,121,121,0.2);">
             <div style="display:flex;align-items:center;gap:12px;margin-bottom:14px;">
-              <div style="width:42px;height:42px;background:linear-gradient(135deg,#6366f1,#8b5cf6);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-size:18px;flex-shrink:0;"><i class="fas fa-heart-pulse"></i></div>
+              <div style="width:42px;height:42px;background:linear-gradient(135deg,#ba7979,#c9547e);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-size:18px;flex-shrink:0;"><i class="fas fa-heart-pulse"></i></div>
               <div>
                 <div class="font-bold">Emotional Patterns</div>
                 <div class="text-sm text-muted">AI-detected patterns in your writing</div>
@@ -2290,7 +2286,7 @@ function getAppHTML(): string {
         <!-- Reflection Questions -->
         <div class="card" style="margin-bottom:20px;">
           <div style="display:flex;align-items:center;gap:12px;margin-bottom:16px;">
-            <div style="width:42px;height:42px;background:linear-gradient(135deg,#8b5cf6,#6366f1);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-size:18px;flex-shrink:0;"><i class="fas fa-question-circle"></i></div>
+            <div style="width:42px;height:42px;background:linear-gradient(135deg,#c9547e,#ba7979);border-radius:10px;display:flex;align-items:center;justify-content:center;color:white;font-size:18px;flex-shrink:0;"><i class="fas fa-question-circle"></i></div>
             <div>
               <div class="font-bold">Daily Reflection Questions</div>
               <div class="text-sm text-muted">Thought-provoking prompts for today</div>
@@ -2669,8 +2665,8 @@ function getAppHTML(): string {
       const completions = JSON.parse(h.completions || '[]');
       return \`
         <div class="habit-row">
-          <div class="habit-icon" style="background:\${h.color || '#6366f1'}22">
-            <span style="color:\${h.color || '#6366f1'}">\${h.icon || '✓'}</span>
+          <div class="habit-icon" style="background:\${h.color || '#ba7979'}22">
+            <span style="color:\${h.color || '#ba7979'}">\${h.icon || '✓'}</span>
           </div>
           <div class="habit-info">
             <div class="habit-name">\${h.name}</div>
@@ -2786,7 +2782,7 @@ function getAppHTML(): string {
   }
   
   function showAddHabitModal() {
-    const colors = ['#6366f1','#8b5cf6','#ec4899','#ef4444','#f59e0b','#10b981','#06b6d4','#3b82f6'];
+    const colors = ['#ba7979','#c9547e','#ec4899','#ef4444','#f59e0b','#10b981','#06b6d4','#3b82f6'];
     let selectedColor = colors[0];
     showModal(\`
       <div class="modal-header">
@@ -2829,7 +2825,7 @@ function getAppHTML(): string {
       await post('/habits', {
         name,
         icon: document.getElementById('habitIcon')?.value || '✓',
-        color: window._habitColor || '#6366f1'
+        color: window._habitColor || '#ba7979'
       });
       closeModal();
       toast('Habit created!', 'success');
@@ -2945,7 +2941,7 @@ function getAppHTML(): string {
       try {
         const safe = query.split('').map(ch => ch.replace(/[.*+?^\${}()|[\]\\]/g, '\\$&')).join('');
         const regex = new RegExp('(' + safe + ')', 'gi');
-        return text.replace(regex, '<mark style="background:rgba(99,102,241,0.2);border-radius:2px;padding:0 2px;">$1</mark>');
+        return text.replace(regex, '<mark style="background:rgba(186,121,121,0.2);border-radius:2px;padding:0 2px;">$1</mark>');
       } catch(e) { return text; }
     };
     return \`
@@ -3119,7 +3115,7 @@ function getAppHTML(): string {
       const blob = new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' });
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
-      a.href = url; a.download = 'mindscribe-export.json'; a.click();
+      a.href = url; a.download = 'aijournal-export.json'; a.click();
       toast('Data exported!', 'success');
     } catch(e) { toast(e.message, 'error'); }
   }
@@ -3160,7 +3156,7 @@ function getAppHTML(): string {
       <div style="display:flex;flex-direction:column;gap:12px;">
         \${[
           { icon: 'fa-fire', color: 'var(--warning)', title: 'Keep your streak!', text: "Don't forget to journal today", time: '2h ago' },
-          { icon: 'fa-brain', color: '#8b5cf6', title: 'AI Insight Ready', text: 'Your weekly reflection is available', time: '1d ago' },
+          { icon: 'fa-brain', color: '#ba7979', title: 'AI Insight Ready', text: 'Your weekly reflection is available', time: '1d ago' },
           { icon: 'fa-bullseye', color: 'var(--success)', title: 'Goal Progress', text: 'You are 70% towards your fitness goal', time: '2d ago' }
         ].map(n => \`
           <div style="display:flex;gap:12px;padding:12px;background:var(--bg-input);border-radius:var(--radius-sm);">
@@ -3195,7 +3191,7 @@ function getAppHTML(): string {
   
   function getMoodColor(mood) {
     const map = { happy:'#fde68a', excited:'#fbcfe8', calm:'#bae6fd', productive:'#bbf7d0', neutral:'#cbd5e1', tired:'#ddd6fe', sad:'#bfdbfe', angry:'#fca5a5', stressed:'#fdba74' };
-    return map[mood] || '#6366f1';
+    return map[mood] || '#ba7979';
   }
   
   function getMoodColors() { return { happy:'#fde68a', excited:'#fbcfe8', calm:'#bae6fd', productive:'#bbf7d0', neutral:'#cbd5e1', tired:'#ddd6fe', sad:'#bfdbfe', angry:'#fca5a5', stressed:'#fdba74' }; }
